@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "1.0.7",
-  "published_at": "2026-08-29T18:12:32Z",
+  "published_at": "2026-08-29T18:45:42Z",
   "mandatory": false,
   "notes": [
     "Расширенный журнал событий и повторных попыток.",
@@ -10,8 +10,8 @@
   ],
   "installer": {
     "url": "https://updates.gramflowhq.com/GramFlow-Update-Bridge-1.0.7.exe",
-    "sha256": "20a37533acc27d92118ad981e7de358249ca84d2bb7f6f4a414ed65f8552eb3e",
-    "size": 6656
+    "sha256": "b14e7cda6b32381f61edd1c0c983f0ba685ec2a12cbb1f2b6822067951dd3f87",
+    "size": 8704
   },
-  "signature": "2w45skjfF/EkEg+6uzM2T3Ed5hJW7oLHzza27dsakk0i8RvWkb5ic7veb3OIVGSCZextbr0XT2Y6Ovrut/d1Ag=="
+  "signature": "pXGaoU3b7MyEh/eNFAureNcp/awLNJg/HnAMRuUeWgN5X7HnJVtNjVlNsEZHJjH4j1BzvM8Jmwaitl5lxvq3CQ=="
 }
