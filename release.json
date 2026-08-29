@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "1.0.7",
-  "published_at": "2026-08-29T18:45:42Z",
+  "version": "1.0.9",
+  "published_at": "2026-08-30T00:00:00Z",
   "mandatory": false,
   "notes": [
-    "Расширенный журнал событий и повторных попыток.",
-    "Исправлена поставка MoviePy, ImageIO и ffmpeg для видео, рилсов и историй.",
-    "Сохранена совместимость x86-64 без обязательных AVX2 и FMA."
+    "Ошибки загрузки историй теперь отображаются для каждого аккаунта.",
+    "Запуск с недействительной сессией завершается с видимым статусом ошибки.",
+    "Исправлены настройки IMAP и определение названий локаций."
   ],
   "installer": {
-    "url": "https://updates.gramflowhq.com/GramFlow-Update-Bridge-1.0.7.exe",
-    "sha256": "b14e7cda6b32381f61edd1c0c983f0ba685ec2a12cbb1f2b6822067951dd3f87",
+    "url": "https://updates.gramflowhq.com/GramFlow-Update-Bridge-1.0.9.exe",
+    "sha256": "70e5e3b35baf7563a75eeb6e0d60c8d98519117ce146d06fb5c6d7c6845705cc",
     "size": 8704
   },
-  "signature": "pXGaoU3b7MyEh/eNFAureNcp/awLNJg/HnAMRuUeWgN5X7HnJVtNjVlNsEZHJjH4j1BzvM8Jmwaitl5lxvq3CQ=="
+  "signature": "Kz9KY+dPIBJY6K/KDsIpYeOqBIMnPlfkWO/wjv824KL6ieahcsOAvAbnNUX22og7f0djiC5grnrzdiL8pUuvBw=="
 }
