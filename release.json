@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "version": "1.0.11",
-  "published_at": "2026-08-30T02:10:00Z",
+  "published_at": "2026-08-30T03:10:00Z",
   "mandatory": false,
   "notes": [
     "Исправлен запуск встроенного браузера из открытого окна GramFlow.",
+    "Исправлена проверка SHA-256 полного установщика в мосте автообновления.",
     "Дочерний процесс использует фактический путь текущего GramFlow.exe.",
-    "Добавлена диагностика запуска без записи cookies и паролей.",
-    "Временные данные сессии удаляются при любой ошибке запуска."
+    "Добавлена диагностика запуска без записи cookies и паролей."
   ],
   "installer": {
     "url": "https://updates.gramflowhq.com/GramFlow-Update-Bridge-1.0.11.exe",
-    "sha256": "45ba75100cf03b8173d9aab77f1b865695a35aa58f442a492125112e31cd7af9",
+    "sha256": "cd59291785311f0f007cc58071b4bf5e6d011f86b3e30e46a0f781308047230c",
     "size": 8704
   },
-  "signature": "359390M/TdzWWZPPf4qt4F61wjsJgjdN6fNZs167Ng00Xcccv2NfI2rRa6riaNvqWV5jeev1hT786pjQttWDCg=="
+  "signature": "2Pmbguw/PdVQSqeGDDi3yqJrxYoJFpiyKJgXezsQqnOoFuGaQ2p5mdOqSRS5Aj2xo7Vi9hSMOfwq9F+0Pk5xDg=="
 }
