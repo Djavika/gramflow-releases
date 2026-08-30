@@ -1,17 +1,18 @@
 {
   "schema": 1,
-  "version": "1.0.10",
-  "published_at": "2026-08-30T01:45:00Z",
+  "version": "1.0.11",
+  "published_at": "2026-08-30T02:10:00Z",
   "mandatory": false,
   "notes": [
-    "Исправлен запуск встроенного браузера из Nuitka-сборки.",
-    "Приложение теперь проверяет, что дочернее окно браузера действительно стартовало.",
-    "Причина частичного сбоя открытия браузеров отображается в журнале."
+    "Исправлен запуск встроенного браузера из открытого окна GramFlow.",
+    "Дочерний процесс использует фактический путь текущего GramFlow.exe.",
+    "Добавлена диагностика запуска без записи cookies и паролей.",
+    "Временные данные сессии удаляются при любой ошибке запуска."
   ],
   "installer": {
-    "url": "https://updates.gramflowhq.com/GramFlow-Update-Bridge-1.0.10.exe",
-    "sha256": "c7cf8148b065d3bc7044a8493e7390a86325396cb128008dd47014305c7a7692",
+    "url": "https://updates.gramflowhq.com/GramFlow-Update-Bridge-1.0.11.exe",
+    "sha256": "45ba75100cf03b8173d9aab77f1b865695a35aa58f442a492125112e31cd7af9",
     "size": 8704
   },
-  "signature": "BPD1AoEeXWrtwqZavZT6YfDDOEumdedPCg6Hq/Dbu79BfNS726+wQnayguke4GGvvU2ECW9jNFsh5cP3D2xDAQ=="
+  "signature": "359390M/TdzWWZPPf4qt4F61wjsJgjdN6fNZs167Ng00Xcccv2NfI2rRa6riaNvqWV5jeev1hT786pjQttWDCg=="
 }
