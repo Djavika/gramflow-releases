@@ -1,18 +1,15 @@
 {
   "schema": 1,
-  "version": "1.0.12",
-  "published_at": "2026-08-30T09:32:54Z",
+  "version": "1.0.13",
+  "published_at": "2026-08-30T17:39:34Z",
   "mandatory": false,
   "notes": [
-    "Исправлена стабильная загрузка историй и рилсов через прокси.",
-    "Видео автоматически приводится к MP4 H.264/AAC 720x1280 с безопасным размером.",
-    "Добавлены подробные этапы подготовки, сессии, загрузки и подтверждения Instagram.",
-    "Сохранена совместимость x86-64 без обязательных AVX2 и FMA."
+    "Ручная локаль и часовой пояс задачи, сохранение свежих cookies, восстановление логина, удаление всех публикаций."
   ],
   "installer": {
-    "url": "https://github.com/Djavika/gramflow-releases/releases/download/v1.0.12/GramFlow-Setup-1.0.12.exe",
-    "sha256": "b3e7ed390c4088c6de88b18ec69548544756c7763c7d98ca35afe77f097d8498",
-    "size": 107634190
+    "url": "https://github.com/Djavika/gramflow-releases/releases/download/v1.0.13/GramFlow-Setup-1.0.13.exe",
+    "sha256": "ede2f4d63d08edae610ee8777fc9736cb13ae80a5f4c9b2f1da8448f6146dde3",
+    "size": 107657419
   },
-  "signature": "u2+FIyHKOebv5bTU/kG6wUrWixRtLOigdUk4ThEoOwbBa6uMc0gVEey/HoAPxDoYLKkTDZeEUhAwcfWTrrm4Cg=="
+  "signature": "GJvqXZTv8nkRrAlSy/5wgYQirW0eU4Xee0XCKxPixdNZcXv9Wscodpc8Dt7YsDplMrKKP13r6tm67gFurhwlBQ=="
 }
