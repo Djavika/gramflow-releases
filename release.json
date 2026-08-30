@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "1.0.11",
-  "published_at": "2026-08-30T03:10:00Z",
+  "version": "1.0.12",
+  "published_at": "2026-08-30T09:32:54Z",
   "mandatory": false,
   "notes": [
-    "Исправлен запуск встроенного браузера из открытого окна GramFlow.",
-    "Исправлена проверка SHA-256 полного установщика в мосте автообновления.",
-    "Дочерний процесс использует фактический путь текущего GramFlow.exe.",
-    "Добавлена диагностика запуска без записи cookies и паролей."
+    "Исправлена стабильная загрузка историй и рилсов через прокси.",
+    "Видео автоматически приводится к MP4 H.264/AAC 720x1280 с безопасным размером.",
+    "Добавлены подробные этапы подготовки, сессии, загрузки и подтверждения Instagram.",
+    "Сохранена совместимость x86-64 без обязательных AVX2 и FMA."
   ],
   "installer": {
-    "url": "https://updates.gramflowhq.com/GramFlow-Update-Bridge-1.0.11.exe",
-    "sha256": "cd59291785311f0f007cc58071b4bf5e6d011f86b3e30e46a0f781308047230c",
-    "size": 8704
+    "url": "https://github.com/Djavika/gramflow-releases/releases/download/v1.0.12/GramFlow-Setup-1.0.12.exe",
+    "sha256": "b3e7ed390c4088c6de88b18ec69548544756c7763c7d98ca35afe77f097d8498",
+    "size": 107634190
   },
-  "signature": "2Pmbguw/PdVQSqeGDDi3yqJrxYoJFpiyKJgXezsQqnOoFuGaQ2p5mdOqSRS5Aj2xo7Vi9hSMOfwq9F+0Pk5xDg=="
+  "signature": "u2+FIyHKOebv5bTU/kG6wUrWixRtLOigdUk4ThEoOwbBa6uMc0gVEey/HoAPxDoYLKkTDZeEUhAwcfWTrrm4Cg=="
 }
