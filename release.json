@@ -1,15 +1,17 @@
 {
   "schema": 1,
-  "version": "1.0.13",
-  "published_at": "2026-08-30T17:39:34Z",
+  "version": "1.0.14",
+  "published_at": "2026-08-31T10:45:29Z",
   "mandatory": false,
   "notes": [
-    "Ручная локаль и часовой пояс задачи, сохранение свежих cookies, восстановление логина, удаление всех публикаций."
+    "Checker-unknown-response-classification-fixed",
+    "Credential-relogin-limited-to-explicit-session-errors",
+    "Temporary-Instagram-errors-exported-separately"
   ],
   "installer": {
-    "url": "https://github.com/Djavika/gramflow-releases/releases/download/v1.0.13/GramFlow-Setup-1.0.13.exe",
-    "sha256": "ede2f4d63d08edae610ee8777fc9736cb13ae80a5f4c9b2f1da8448f6146dde3",
-    "size": 107657419
+    "url": "https://github.com/Djavika/gramflow-releases/releases/download/v1.0.14/GramFlow-Setup-1.0.14.exe",
+    "sha256": "d566a3973a28bbad8f78479f294f35920abf3e2912153cc46d2c48113c73363a",
+    "size": 107766933
   },
-  "signature": "GJvqXZTv8nkRrAlSy/5wgYQirW0eU4Xee0XCKxPixdNZcXv9Wscodpc8Dt7YsDplMrKKP13r6tm67gFurhwlBQ=="
+  "signature": "87v82PoW48ski3cuVCH4EDCT1H99ZZomfHV9xxGehqEnMo9hJloYz3nLk6BCjc5Olvx09d/vGImn9C9Vt6eUAg=="
 }
